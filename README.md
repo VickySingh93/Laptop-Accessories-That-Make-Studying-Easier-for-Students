@@ -1,0 +1,2 @@
+# Laptop-Accessories-That-Make-Studying-Easier-for-Students
+Laptop accessories can make studying easier and more efficient. A laptop stand improves posture, while an external keyboard and mouse enhance comfort. Noise-cancelling headphones boost focus, and external storage secures files. With the right tools,students study smarter a stay productive.Laptop Cooling Pad Intensive use can cause laptop to heat up
